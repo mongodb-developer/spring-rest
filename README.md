@@ -12,6 +12,9 @@ This is a basic CRUD API built with Spring Boot and MongoDB. It shows how to:
 - Java 21
 - Maven 3.9+
 - MongoDB running locally or a MongoDB Atlas URI
+  * Register for a free [MongoDB Atlas account](https://www.mongodb.com/products/platform/atlas-database): A cloud-based MongoDB account for creating your database and managing data.
+    * Or [create an Atlas Ephemeral Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-ephemeral-cluster/), a temporary Atlas Free cluster that you can claim within 7 days to convert into a standard Free cluster.
+
 
 ## How to Run
 
